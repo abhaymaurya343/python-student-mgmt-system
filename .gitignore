@@ -1,0 +1,20 @@
+# Python bytecode and cache directories
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Runtime SQLite database and activity logs (auto-generated on startup)
+*.db
+*.sqlite3
+*.log
+
+# OS / IDE artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
